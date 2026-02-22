@@ -52,6 +52,5 @@ This project helped me improve my understanding of SQL queries, data analysis, a
 ---
 
 ## 👨‍💻 Author
-Abhishek Suri
-
+AMAN CHHABRA
 This project is part of my Data Analytics learning journey and portfolio.
