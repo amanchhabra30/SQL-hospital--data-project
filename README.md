@@ -1,10 +1,35 @@
-# SQL Data Analysis Project
+# Hospital Data Analysis & Reporting | SQL
 
 ## 📌 Project Overview
-This SQL project contains a set of business-related questions and their solutions using structured query language (SQL). The project includes the dataset, SQL queries, and answers to analyze and extract meaningful insights from the data.
+This project demonstrates SQL-based analysis of hospital operational data to extract insights for performance monitoring and decision-making. It includes querying multiple tables, applying joins, filters, and aggregations to identify key trends and operational patterns. The project highlights structured data analysis, business insight generation, and reporting skills relevant for analyst roles including Operations Analyst, Financial Analyst, Risk Analyst, Commercial Analyst, Investment Analyst, and Supply Chain Analyst.
 
-The purpose of this project is to demonstrate SQL skills including data retrieval, filtering, aggregation, and analysis.
+## 🧠 Key Objectives
+- Analyse hospital operational data across multiple tables using SQL  
+- Identify patterns in patient admissions, department performance, and resource utilization  
+- Extract actionable insights for management reporting and process improvement  
 
+## 📊 Sample Insights
+| Insight | Interpretation |
+|---------|----------------|
+| Highest patient load | Emergency department busiest on weekdays |
+| Resource utilization | ICU occupancy trends suggest optimization opportunities |
+| Revenue drivers | Certain procedures generate majority of hospital revenue |
+
+## 🛠️ Tools & Techniques
+- SQL (joins, GROUP BY, aggregates, filtering, subqueries)  
+- Multi-table relational database analysis  
+- Data interpretation and business insight generation  
+
+## 🚀 How to Run
+1. Clone the repository  
+2. Load SQL scripts in PostgreSQL/MySQL  
+3. Execute queries in `hospital_analysis.sql`  
+4. Review results for operational and financial insights  
+
+## ✨ Impact
+- Supports hospital management in optimizing resources  
+- Enables data-driven decisions in operations and revenue planning  
+- Demonstrates structured SQL analysis for real-world business problems
 ---
 
 ## 📂 Project Contents
